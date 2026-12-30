@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
     currentYear.textContent = String(new Date().getFullYear());
   }
 
+  // Mobile nav toggle
   if (navToggle && primaryNav) {
     navToggle.addEventListener("click", () => {
       const isOpen = primaryNav.classList.toggle("is-open");
@@ -16,80 +17,108 @@ document.addEventListener("DOMContentLoaded", () => {
 
     navLinks.forEach((link) => {
       link.addEventListener("click", () => {
-        if (primaryNav.classList.contains("is-open")) {
-          primaryNav.classList.remove("is-open");
-          navToggle.setAttribute("aria-expanded", "false");
-        }
+        primaryNav.classList.remove("is-open");
+        navToggle.setAttribute("aria-expanded", "false");
       });
     });
   }
 
-  // Highlight active section in navigation
-  const sections = document.querySelectorAll("main section[id]");
-  if ("IntersectionObserver" in window && sections.length > 0) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          const id = entry.target.getAttribute("id");
-          navLinks.forEach((link) => {
-            link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
-          });
-        });
-      },
-      { rootMargin: "-35% 0px -55% 0px" }
-    );
+  // Delivery route line scroll progress & stop highlights
+  const routeFill = document.getElementById("routeFill");
+  const routeStops = document.querySelectorAll(".route-stop");
+  const stopIds = ["profile", "skills", "work", "experience", "contact"];
+  const stopEls = stopIds.map((id) => document.getElementById(id)).filter(Boolean);
 
-    sections.forEach((section) => observer.observe(section));
-  }
-
-  // Lightbox for enlarging illustrations
-  const lightbox = document.getElementById("lightbox");
-  const lightboxImg = document.getElementById("lightboxImg");
-  const lightboxCaption = document.getElementById("lightboxCaption");
-  const lightboxClose = document.getElementById("lightboxClose");
-  const lightboxBackdrop = document.getElementById("lightboxBackdrop");
-  const triggers = document.querySelectorAll(".illustration-trigger");
-
-  let lastFocusedElement = null;
-
-  function openLightbox(src, alt, caption) {
-    if (!lightbox || !lightboxImg || !lightboxCaption) return;
-    lastFocusedElement = document.activeElement;
-    lightboxImg.src = src;
-    lightboxImg.alt = alt;
-    lightboxCaption.textContent = caption;
-    lightbox.hidden = false;
-    document.body.style.overflow = "hidden";
-    if (lightboxClose) lightboxClose.focus();
-  }
-
-  function closeLightbox() {
-    if (!lightbox) return;
-    lightbox.hidden = true;
-    document.body.style.overflow = "";
-    if (lightboxImg) lightboxImg.src = "";
-    if (lastFocusedElement && typeof lastFocusedElement.focus === "function") {
-      lastFocusedElement.focus();
+  function updateRouteProgress() {
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+    if (routeFill) {
+      routeFill.style.width = `${progress}%`;
     }
+
+    let activeIndex = 0;
+    stopEls.forEach((el, idx) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top <= window.innerHeight * 0.45) {
+        activeIndex = idx;
+      }
+    });
+
+    routeStops.forEach((stop, idx) => {
+      stop.classList.toggle("is-active", idx === activeIndex);
+      stop.classList.toggle("is-passed", idx < activeIndex);
+    });
   }
 
-  triggers.forEach((trigger) => {
-    trigger.addEventListener("click", () => {
-      const src = trigger.getAttribute("data-lightbox-src") || "";
-      const caption = trigger.getAttribute("data-lightbox-caption") || "";
-      const img = trigger.querySelector("img");
-      const alt = img ? img.getAttribute("alt") || "" : "";
-      if (src) openLightbox(src, alt, caption);
+  window.addEventListener("scroll", updateRouteProgress, { passive: true });
+  updateRouteProgress();
+
+  // Interactive cardboard skill boxes
+  const boxLids = document.querySelectorAll(".box-lid");
+  boxLids.forEach((lid) => {
+    lid.addEventListener("click", () => {
+      const isExpanded = lid.getAttribute("aria-expanded") === "true";
+      const nextState = !isExpanded;
+      lid.setAttribute("aria-expanded", String(nextState));
+
+      const stateLabel = lid.querySelector(".box-state");
+      if (stateLabel) {
+        stateLabel.textContent = nextState ? "Opened" : "Tap to open";
+      }
+
+      const content = lid.nextElementSibling;
+      if (content) {
+        content.hidden = !nextState;
+      }
     });
   });
 
-  if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
-  if (lightboxBackdrop) lightboxBackdrop.addEventListener("click", closeLightbox);
+  // Returns Desk reverse parcel animation on scroll
+  const returnsCard = document.getElementById("returnsDeskCard");
+  if (returnsCard && "IntersectionObserver" in window) {
+    const returnsObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            returnsCard.classList.add("is-resolved");
+            returnsObserver.unobserve(returnsCard);
+          }
+        });
+      },
+      { threshold: 0.3 }
+    );
+    returnsObserver.observe(returnsCard);
+  } else if (returnsCard) {
+    returnsCard.classList.add("is-resolved");
+  }
+
+  // Recruiter Express View Modal
+  const expressBtn = document.getElementById("expressBtn");
+  const expressModal = document.getElementById("expressModal");
+  const expressClose = document.getElementById("expressClose");
+  const expressBackdrop = document.getElementById("expressBackdrop");
+
+  function openExpressModal() {
+    if (!expressModal) return;
+    expressModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (expressClose) expressClose.focus();
+  }
+
+  function closeExpressModal() {
+    if (!expressModal) return;
+    expressModal.hidden = true;
+    document.body.style.overflow = "";
+    if (expressBtn) expressBtn.focus();
+  }
+
+  if (expressBtn) expressBtn.addEventListener("click", openExpressModal);
+  if (expressClose) expressClose.addEventListener("click", closeExpressModal);
+  if (expressBackdrop) expressBackdrop.addEventListener("click", closeExpressModal);
 
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && lightbox && !lightbox.hidden) {
-      closeLightbox();
+    if (event.key === "Escape" && expressModal && !expressModal.hidden) {
+      closeExpressModal();
     }
   });
 });

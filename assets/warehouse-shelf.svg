@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-label="Original illustration of a warehouse shelf with labeled inventory">
+  <rect width="520" height="300" rx="16" fill="#FAF8F5"/>
+  <!-- Shelf uprights -->
+  <rect x="52" y="34" width="14" height="236" rx="4" fill="#0F172A"/>
+  <rect x="454" y="34" width="14" height="236" rx="4" fill="#0F172A"/>
+  <!-- Top shelf -->
+  <rect x="52" y="114" width="416" height="12" rx="3" fill="#0F172A"/>
+  <!-- Middle shelf -->
+  <rect x="52" y="204" width="416" height="12" rx="3" fill="#0F172A"/>
+  <!-- Boxes on top shelf -->
+  <rect x="86" y="54" width="96" height="60" rx="5" fill="#D4A373" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="124" y="54" width="18" height="18" fill="#EA580C"/>
+  <rect x="204" y="64" width="112" height="50" rx="5" fill="#E6CCB2" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="220" y="78" width="44" height="18" rx="2" fill="#FFFFFF"/>
+  <rect x="338" y="48" width="92" height="66" rx="5" fill="#C69C6D" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="375" y="48" width="18" height="20" fill="#0F172A"/>
+  <!-- Boxes on middle shelf -->
+  <rect x="86" y="142" width="130" height="62" rx="5" fill="#E6CCB2" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="104" y="160" width="52" height="22" rx="3" fill="#FFFFFF"/>
+  <rect x="238" y="138" width="88" height="66" rx="5" fill="#D4A373" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="272" y="138" width="18" height="20" fill="#EA580C"/>
+  <rect x="346" y="150" width="84" height="54" rx="5" fill="#0F172A"/>
+  <line x1="364" y1="172" x2="412" y2="172" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+  <line x1="364" y1="186" x2="398" y2="186" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Floor boxes -->
+  <rect x="102" y="228" width="110" height="42" rx="5" fill="#D4A373" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="234" y="228" width="110" height="42" rx="5" fill="#C69C6D" stroke="#0F172A" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" role="img" aria-label="Original illustration of a return parcel">
+  <rect width="220" height="140" rx="12" fill="transparent"/>
+  <!-- Reverse arrow -->
+  <path d="M180 28H56" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M68 18L52 28l16 10" fill="none" stroke="#EA580C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Return Parcel -->
+  <rect x="64" y="48" width="96" height="72" rx="8" fill="#D4A373" stroke="#0F172A" stroke-width="3"/>
+  <rect x="102" y="48" width="20" height="22" fill="#EA580C"/>
+  <rect x="78" y="84" width="44" height="22" rx="3" fill="#FFFFFF"/>
+  <line x1="84" y1="93" x2="114" y2="93" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="84" y1="100" x2="106" y2="100" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

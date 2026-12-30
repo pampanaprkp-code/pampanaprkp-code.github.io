@@ -3,407 +3,490 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Pampana Ramakrishna Prasad — E-commerce Operations Executive. Portfolio featuring Catalog Management, Product Listing, Returns Handling, Experience, and Tools." />
+  <meta name="description" content="Pampana Ramakrishna Prasad — E-commerce Operations Executive. Parcel-journey portfolio featuring Catalog Management, Product Listing, Returns Desk, Experience, and Contact." />
   <title>Pampana Ramakrishna Prasad | E-commerce Operations Executive</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <!-- Top Navigation & Delivery Route Line -->
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Pampana Ramakrishna Prasad Home">
-        <span class="brand-mark">PRP</span>
+        <span class="brand-box" aria-hidden="true">PKG</span>
         <span class="brand-name">Pampana Ramakrishna Prasad</span>
       </a>
 
-      <button
-        class="nav-toggle"
-        id="navToggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primaryNav"
-        aria-label="Toggle navigation menu"
-      >
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
+      <div class="header-actions">
+        <button type="button" class="btn-express" id="expressBtn">
+          Recruiter express view
+        </button>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
 
       <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li><a href="#about">About</a></li>
+          <li><a href="#profile">Profile</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#work">Work</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a href="#contact" class="nav-cta">Contact</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+    </div>
+
+    <!-- Delivery Route Progress Bar -->
+    <div class="route-bar" aria-label="Delivery route progress">
+      <div class="container route-inner">
+        <div class="route-track" aria-hidden="true">
+          <div class="route-fill" id="routeFill"></div>
+        </div>
+        <ol class="route-stops">
+          <li><a href="#profile" class="route-stop is-active" data-stop="profile"><span class="stop-dot"></span><span class="stop-label">Profile</span></a></li>
+          <li><a href="#skills" class="route-stop" data-stop="skills"><span class="stop-dot"></span><span class="stop-label">Skills</span></a></li>
+          <li><a href="#work" class="route-stop" data-stop="work"><span class="stop-dot"></span><span class="stop-label">Work</span></a></li>
+          <li><a href="#experience" class="route-stop" data-stop="experience"><span class="stop-dot"></span><span class="stop-label">Experience</span></a></li>
+          <li><a href="#contact" class="route-stop" data-stop="contact"><span class="stop-dot"></span><span class="stop-label">Contact</span></a></li>
+        </ol>
+      </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
+    <!-- 1. Hero as a Shipping Label -->
     <section class="hero section" aria-labelledby="hero-title">
-      <div class="container hero-layout">
-        <div class="hero-copy">
-          <p class="hero-eyebrow">Pampana Ramakrishna Prasad</p>
-          <h1 id="hero-title" class="hero-title">E-commerce Operations Executive</h1>
-          <p class="hero-summary">
-            Currently working as an Operations Executive at ICP Solutions Private Ltd, managing daily Shopify orders, inventory tracking, product listings, returns, and vendor coordination. Combining hands-on operations with SQL and Python reporting skills to keep catalogs accurate and fulfillment on schedule.
-          </p>
-          <div class="hero-actions">
-            <a href="#work" class="btn btn-primary">View my work</a>
-            <a href="Pampana_Ramakrishna_Prasad_Public_Resume.pdf" class="btn btn-secondary" download>
-              Download resume
-            </a>
+      <div class="container hero-grid">
+        <div class="shipping-label">
+          <div class="label-top">
+            <span class="label-badge">PRIORITY DISPATCH</span>
+            <span class="label-code">ROUTE: OPS &rarr; E-COMM</span>
+          </div>
+
+          <div class="label-route-row">
+            <div class="label-endpoint">
+              <span class="endpoint-tag">FROM</span>
+              <strong>Operations</strong>
+            </div>
+            <div class="label-arrow" aria-hidden="true">&rarr;</div>
+            <div class="label-endpoint">
+              <span class="endpoint-tag">TO</span>
+              <strong>E-commerce</strong>
+            </div>
+          </div>
+
+          <div class="label-recipient">
+            <p class="recipient-name">Pampana Ramakrishna Prasad</p>
+            <h1 id="hero-title" class="recipient-role">E-commerce Operations Executive</h1>
+            <p class="recipient-summary">
+              Operations Executive at ICP Solutions Private Ltd managing daily Shopify orders, inventory tracking, product listings, returns, and vendor coordination. Combining hands-on fulfillment discipline with SQL and Python reporting skills.
+            </p>
+          </div>
+
+          <div class="label-footer">
+            <div class="hero-actions">
+              <a href="#profile" class="btn btn-primary">Track my journey</a>
+              <a href="Pampana_Ramakrishna_Prasad_Public_Resume.pdf" class="btn btn-secondary" download>
+                Download public resume
+              </a>
+            </div>
+            <div class="barcode" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
           </div>
         </div>
 
-        <figure class="illustration-figure hero-media">
-          <button
-            type="button"
-            class="illustration-trigger"
-            data-lightbox-src="assets/hero-illustration.svg"
-            data-lightbox-caption="Illustration — conceptual e-commerce operations workflow (not proof of company data)."
-            aria-label="Enlarge hero workflow illustration"
-          >
-            <img src="assets/hero-illustration.svg" alt="Conceptual illustration of e-commerce operations workflow" />
-            <span class="zoom-hint">Click to enlarge</span>
-          </button>
-          <figcaption class="illustration-caption">
-            Illustration &mdash; conceptual operations flow (not proof of company data).
-          </figcaption>
+        <figure class="illustration-box">
+          <img src="assets/van.svg" alt="Original illustration of a delivery van in motion" />
+          <figcaption>Illustration &mdash; parcel dispatch &amp; delivery van.</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="section section-alt" aria-labelledby="about-title">
+    <!-- 2. About Me as a Packing Slip -->
+    <section id="profile" class="section section-kraft" aria-labelledby="profile-title">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag">About</span>
-          <h2 id="about-title" class="section-title">Focused on reliable, detail-driven e-commerce operations</h2>
-        </div>
-        <div class="about-content">
-          <p>
-            I am an Operations Executive at <strong>ICP Solutions Private Ltd</strong>, where I handle daily Shopify order fulfillment, inventory tracking, product listings, returns tracking, and vendor coordination. Before this, I worked as a Lab Assistant in Technical Support &amp; Maintenance at Malla Reddy Engineering College, developing strong habits in system reliability, documentation, and issue resolution.
+        <div class="packing-slip">
+          <div class="slip-header">
+            <div>
+              <span class="section-tag">Stop 01 &bull; Packing Slip</span>
+              <h2 id="profile-title" class="section-title">What's Inside This Parcel</h2>
+            </div>
+            <span class="slip-id">SLIP #E-OPS-01</span>
+          </div>
+
+          <p class="slip-intro">
+            I am an Operations Executive at <strong>ICP Solutions Private Ltd</strong> (Oct 2025 &ndash; Present) transitioning deeper into <strong>E-commerce Operations</strong>. Previously a Lab Assistant in Technical Support &amp; Maintenance at Malla Reddy Engineering College, and currently pursuing an <strong>MCA</strong> at Wesley Post Graduate College.
           </p>
-          <p>
-            Alongside my full-time operations role, I am pursuing a <strong>Master of Computer Applications (MCA)</strong> at Wesley Post Graduate College, building on my B.Sc (MSCS) degree. My goal is to grow as an E-commerce Operations Executive who bridges day-to-day execution with structured data and process discipline.
-          </p>
+
+          <div class="slip-table-wrap">
+            <table class="slip-table">
+              <thead>
+                <tr>
+                  <th>Qty / Item</th>
+                  <th>Skill Area</th>
+                  <th>Operational Focus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>01</td>
+                  <td><strong>Catalog Management</strong></td>
+                  <td>Auditing SKUs against stock &amp; supplier records; removing duplicates</td>
+                </tr>
+                <tr>
+                  <td>02</td>
+                  <td><strong>Product Listing</strong></td>
+                  <td>Checklist reviews for titles, images, pricing &amp; live verification</td>
+                </tr>
+                <tr>
+                  <td>03</td>
+                  <td><strong>Returns Handling</strong></td>
+                  <td>Logging return reasons by product &amp; coordinating warehouse/courier follow-up</td>
+                </tr>
+                <tr>
+                  <td>04</td>
+                  <td><strong>Order Fulfillment</strong></td>
+                  <td>Daily Shopify order processing and timely dispatch coordination</td>
+                </tr>
+                <tr>
+                  <td>05</td>
+                  <td><strong>Vendor Coordination</strong></td>
+                  <td>Inventory replenishment and issue resolution with product vendors</td>
+                </tr>
+                <tr>
+                  <td>06</td>
+                  <td><strong>Operational Reporting</strong></td>
+                  <td>Structured tracking using SQL, MySQL, Python (Pandas), and CSV data</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills -->
+    <!-- 3. Skills as Cardboard Boxes -->
     <section id="skills" class="section" aria-labelledby="skills-title">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Skills</span>
-          <h2 id="skills-title" class="section-title">Core E-commerce &amp; Operational Capabilities</h2>
-          <p class="section-subtitle">Numbered capabilities supported by my daily operations work and technical background.</p>
+        <div class="section-head-split">
+          <div>
+            <span class="section-tag">Stop 02 &bull; Parcel Contents</span>
+            <h2 id="skills-title" class="section-title">Interactive Skill Boxes</h2>
+            <p class="section-subtitle">Click or tap any cardboard box to unseal and view what's inside.</p>
+          </div>
+          <figure class="illustration-mini">
+            <img src="assets/boxes.svg" alt="Original illustration of stacked cardboard boxes" />
+          </figure>
         </div>
 
-        <div class="skills-grid">
-          <article class="skill-card">
-            <span class="skill-num">01</span>
-            <h3>Catalog Management</h3>
-            <p class="skill-desc">Cross-checking product records against stock and supplier data, correcting errors, and removing duplicate entries.</p>
-            <p class="skill-deliverable"><strong>Deliverable:</strong> Clean, deduplicated master catalog aligned with supplier and stock data.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-num">02</span>
-            <h3>Product Listing</h3>
-            <p class="skill-desc">Reviewing titles, images, prices, and specifications against a structured checklist and verifying live updates.</p>
-            <p class="skill-deliverable"><strong>Deliverable:</strong> Consistent, verified product listings with accurate specifications.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-num">03</span>
-            <h3>Returns Handling</h3>
-            <p class="skill-desc">Logging returns by product and reason, identifying repeat issues, and coordinating follow-ups with warehouse and courier teams.</p>
-            <p class="skill-deliverable"><strong>Deliverable:</strong> Structured return-reason log for faster pending case resolution.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-num">04</span>
-            <h3>Order Processing &amp; Fulfillment</h3>
-            <p class="skill-desc">Managing and processing daily Shopify orders end-to-end to ensure accurate fulfillment and timely dispatch.</p>
-            <p class="skill-deliverable"><strong>Deliverable:</strong> Daily order fulfillment tracking and on-time dispatch readiness.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-num">05</span>
-            <h3>Inventory &amp; Vendor Coordination</h3>
-            <p class="skill-desc">Tracking inventory via Shopify and internal tools while coordinating with product vendors on replenishment and issues.</p>
-            <p class="skill-deliverable"><strong>Deliverable:</strong> Up-to-date stock tracking and vendor replenishment follow-ups.</p>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-num">06</span>
-            <h3>Operational Reporting</h3>
-            <p class="skill-desc">Monitoring workflows and analyzing structured operational datasets using SQL, Python (Pandas), and CSV files.</p>
-            <p class="skill-deliverable"><strong>Deliverable:</strong> Structured operational summaries and issue-tracking reports.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Case Studies (Work) -->
-    <section id="work" class="section section-alt" aria-labelledby="work-title">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Work</span>
-          <h2 id="work-title" class="section-title">Operational Case Studies</h2>
-          <p class="section-subtitle">Click any workflow illustration to view it larger.</p>
-        </div>
-
-        <div class="cases-stack">
-          <!-- Case Study 1: Returns -->
-          <article class="case-row">
-            <figure class="illustration-figure case-media">
-              <button
-                type="button"
-                class="illustration-trigger"
-                data-lightbox-src="assets/returns-illustration.svg"
-                data-lightbox-caption="Illustration — conceptual returns tracking workflow (not proof of company data)."
-                aria-label="Enlarge returns workflow illustration"
-              >
-                <img src="assets/returns-illustration.svg" alt="Conceptual illustration of returns tracking workflow" />
-                <span class="zoom-hint">Click to enlarge</span>
-              </button>
-              <figcaption class="illustration-caption">
-                Illustration &mdash; conceptual returns workflow (not proof of company data).
-              </figcaption>
-            </figure>
-
-            <div class="case-body">
-              <span class="case-kicker">Case Study 01</span>
-              <h3>Returns Tracking &amp; Follow-Up</h3>
-              <dl class="case-dl">
-                <div class="case-item">
-                  <dt>Objective</dt>
-                  <dd>Make return reasons clear and speed up follow-up on frequent returns.</dd>
-                </div>
-                <div class="case-item">
-                  <dt>My contribution</dt>
-                  <dd>Owned the return-reason logging process and coordinated directly with warehouse and courier teams on pending cases.</dd>
-                </div>
-                <div class="case-item">
-                  <dt>Steps</dt>
-                  <dd>Recorded each return by product and reason, reviewed repeat issues across items, and followed up with warehouse and courier contacts.</dd>
-                </div>
-                <div class="case-item case-outcome">
-                  <dt>Outcome</dt>
-                  <dd>Return reasons became easier to spot, and pending cases were followed up faster.</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
-
-          <!-- Case Study 2: Catalog -->
-          <article class="case-row">
-            <figure class="illustration-figure case-media">
-              <button
-                type="button"
-                class="illustration-trigger"
-                data-lightbox-src="assets/catalog-illustration.svg"
-                data-lightbox-caption="Illustration — conceptual catalog accuracy workflow (not proof of company data)."
-                aria-label="Enlarge catalog accuracy illustration"
-              >
-                <img src="assets/catalog-illustration.svg" alt="Conceptual illustration of catalog accuracy workflow" />
-                <span class="zoom-hint">Click to enlarge</span>
-              </button>
-              <figcaption class="illustration-caption">
-                Illustration &mdash; conceptual catalog workflow (not proof of company data).
-              </figcaption>
-            </figure>
-
-            <div class="case-body">
-              <span class="case-kicker">Case Study 02</span>
-              <h3>Catalog Accuracy &amp; Maintenance</h3>
-              <dl class="case-dl">
-                <div class="case-item">
-                  <dt>Objective</dt>
-                  <dd>Resolve missing, duplicate, and outdated details in the product catalog.</dd>
-                </div>
-                <div class="case-item">
-                  <dt>My contribution</dt>
-                  <dd>Audited catalog entries against source records and cleaned up inconsistent product data.</dd>
-                </div>
-                <div class="case-item">
-                  <dt>Steps</dt>
-                  <dd>Checked the catalog against stock and supplier data, corrected inaccurate fields, and removed duplicate entries.</dd>
-                </div>
-                <div class="case-item case-outcome">
-                  <dt>Outcome</dt>
-                  <dd>The catalog became more accurate and easier for the team to maintain.</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
-
-          <!-- Case Study 3: Product Listing -->
-          <article class="case-row">
-            <figure class="illustration-figure case-media">
-              <button
-                type="button"
-                class="illustration-trigger"
-                data-lightbox-src="assets/listing-illustration.svg"
-                data-lightbox-caption="Illustration — conceptual product listing checklist (not proof of company data)."
-                aria-label="Enlarge product listing checklist illustration"
-              >
-                <img src="assets/listing-illustration.svg" alt="Conceptual illustration of product listing quality checklist" />
-                <span class="zoom-hint">Click to enlarge</span>
-              </button>
-              <figcaption class="illustration-caption">
-                Illustration &mdash; conceptual listing checklist (not proof of company data).
-              </figcaption>
-            </figure>
-
-            <div class="case-body">
-              <span class="case-kicker">Case Study 03</span>
-              <h3>Product Listing Quality</h3>
-              <dl class="case-dl">
-                <div class="case-item">
-                  <dt>Objective</dt>
-                  <dd>Eliminate listing errors in titles, images, prices, and specifications that caused customer confusion.</dd>
-                </div>
-                <div class="case-item">
-                  <dt>My contribution</dt>
-                  <dd>Introduced a structured pre- and post-publish listing review using a checklist.</dd>
-                </div>
-                <div class="case-item">
-                  <dt>Steps</dt>
-                  <dd>Reviewed listings against a checklist, corrected title, image, price, and specification errors, and verified changes after going live.</dd>
-                </div>
-                <div class="case-item case-outcome">
-                  <dt>Outcome</dt>
-                  <dd>Listings became clearer and more consistent.</dd>
-                </div>
-              </dl>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section" aria-labelledby="experience-title">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Experience</span>
-          <h2 id="experience-title" class="section-title">Work Experience</h2>
-        </div>
-
-        <div class="exp-list-wrap">
-          <article class="exp-card exp-current">
-            <div class="exp-top">
-              <div>
-                <h3>Operations Executive</h3>
-                <p class="exp-org">ICP Solutions Private Ltd</p>
-              </div>
-              <span class="exp-period">Oct 2025 &ndash; Present</span>
-            </div>
-            <ul class="exp-bullets">
-              <li>Managed and processed daily Shopify orders, ensuring accurate fulfillment and timely dispatch.</li>
-              <li>Used Shopify and internal tools for inventory tracking, operational workflow, and customer issue handling.</li>
-              <li>Coordinated with product vendors for inventory replenishment and issue resolution.</li>
-              <li>Handled product listings, returns tracking, and operational reporting.</li>
-              <li>Improved operational efficiency through strong coordination and process monitoring.</li>
-            </ul>
-          </article>
-
-          <article class="exp-card">
-            <div class="exp-top">
-              <div>
-                <h3>Lab Assistant &ndash; Technical Support &amp; Maintenance</h3>
-                <p class="exp-org">Malla Reddy Engineering College</p>
-              </div>
-              <span class="exp-period">Mar 2024 &ndash; May 2025</span>
-            </div>
-            <ul class="exp-bullets">
-              <li>Provided technical support during programming lab sessions by configuring systems, IDEs, and compilers.</li>
-              <li>Troubleshot Python, Java, and C/C++ coding environment issues for students.</li>
-              <li>Supported faculty with lab setup, software installation, and maintenance.</li>
-              <li>Performed system backups, access control, and lab security monitoring.</li>
-              <li>Assisted in updating technical lab materials aligned with academic requirements.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Tools -->
-    <section id="tools" class="section section-alt" aria-labelledby="tools-title">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Tools</span>
-          <h2 id="tools-title" class="section-title">Tools &amp; Technologies</h2>
-          <p class="section-subtitle">Only tools and technologies listed in my resume.</p>
-        </div>
-
-        <div class="tools-grid">
-          <div class="tool-box">
-            <h3>E-commerce &amp; Operations</h3>
-            <div class="tag-row">
-              <span class="tag tag-primary">Shopify</span>
+        <div class="boxes-grid">
+          <div class="parcel-box">
+            <button type="button" class="box-lid" aria-expanded="false">
+              <span class="box-tape" aria-hidden="true"></span>
+              <span class="box-title-row">
+                <span class="box-num">BOX 01</span>
+                <span class="box-state">Tap to open</span>
+              </span>
+              <h3>Catalog Management</h3>
+            </button>
+            <div class="box-contents" hidden>
+              <p>Cross-checking catalog records against stock and supplier data, fixing missing or outdated fields, and removing duplicates.</p>
+              <p class="box-meta"><strong>Tools:</strong> Shopify, Internal Tools, CSV</p>
             </div>
           </div>
 
-          <div class="tool-box">
-            <h3>Data &amp; Databases</h3>
+          <div class="parcel-box">
+            <button type="button" class="box-lid" aria-expanded="false">
+              <span class="box-tape" aria-hidden="true"></span>
+              <span class="box-title-row">
+                <span class="box-num">BOX 02</span>
+                <span class="box-state">Tap to open</span>
+              </span>
+              <h3>Product Listing</h3>
+            </button>
+            <div class="box-contents" hidden>
+              <p>Reviewing titles, images, prices, and specifications with a checklist and verifying updates after going live.</p>
+              <p class="box-meta"><strong>Tools:</strong> Shopify, QA Checklist</p>
+            </div>
+          </div>
+
+          <div class="parcel-box">
+            <button type="button" class="box-lid" aria-expanded="false">
+              <span class="box-tape" aria-hidden="true"></span>
+              <span class="box-title-row">
+                <span class="box-num">BOX 03</span>
+                <span class="box-state">Tap to open</span>
+              </span>
+              <h3>Returns Handling</h3>
+            </button>
+            <div class="box-contents" hidden>
+              <p>Recording each return by product and reason, spotting repeat issues, and coordinating with warehouse and courier teams.</p>
+              <p class="box-meta"><strong>Focus:</strong> Reason tracking &amp; pending follow-ups</p>
+            </div>
+          </div>
+
+          <div class="parcel-box">
+            <button type="button" class="box-lid" aria-expanded="false">
+              <span class="box-tape" aria-hidden="true"></span>
+              <span class="box-title-row">
+                <span class="box-num">BOX 04</span>
+                <span class="box-state">Tap to open</span>
+              </span>
+              <h3>Order Processing</h3>
+            </button>
+            <div class="box-contents" hidden>
+              <p>Managing and processing daily Shopify orders end-to-end to support accurate fulfillment and timely dispatch.</p>
+              <p class="box-meta"><strong>Tools:</strong> Shopify, Internal Workflow Tools</p>
+            </div>
+          </div>
+
+          <div class="parcel-box">
+            <button type="button" class="box-lid" aria-expanded="false">
+              <span class="box-tape" aria-hidden="true"></span>
+              <span class="box-title-row">
+                <span class="box-num">BOX 05</span>
+                <span class="box-state">Tap to open</span>
+              </span>
+              <h3>Vendor Coordination</h3>
+            </button>
+            <div class="box-contents" hidden>
+              <p>Coordinating directly with product vendors for inventory replenishment, stock verification, and issue resolution.</p>
+              <p class="box-meta"><strong>Focus:</strong> Stock continuity &amp; issue resolution</p>
+            </div>
+          </div>
+
+          <div class="parcel-box">
+            <button type="button" class="box-lid" aria-expanded="false">
+              <span class="box-tape" aria-hidden="true"></span>
+              <span class="box-title-row">
+                <span class="box-num">BOX 06</span>
+                <span class="box-state">Tap to open</span>
+              </span>
+              <h3>Operational Reporting</h3>
+            </button>
+            <div class="box-contents" hidden>
+              <p>Tracking operational workflows and analyzing structured datasets to support process monitoring and accuracy.</p>
+              <p class="box-meta"><strong>Tools:</strong> SQL, MySQL, Python (Pandas, NumPy)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Case Studies: Warehouse Work Orders -->
+    <section id="work" class="section section-alt" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="section-tag">Stop 03 &bull; Warehouse Work Orders</span>
+            <h2 id="work-title" class="section-title">Catalog &amp; Listing Work Orders</h2>
+            <p class="section-subtitle">Structured operational work orders for catalog accuracy and listing quality.</p>
+          </div>
+          <figure class="illustration-mini">
+            <img src="assets/warehouse-shelf.svg" alt="Original illustration of a warehouse shelf with inventory boxes" />
+          </figure>
+        </div>
+
+        <div class="work-orders-grid">
+          <article class="work-order">
+            <div class="wo-header">
+              <span class="wo-id">WORK ORDER #WO-101</span>
+              <span class="wo-status">COMPLETED</span>
+            </div>
+            <h3>Catalog Accuracy &amp; Maintenance</h3>
+            <dl class="wo-dl">
+              <div class="wo-row">
+                <dt>Problem</dt>
+                <dd>Product catalog had missing, duplicate, or outdated details.</dd>
+              </div>
+              <div class="wo-row">
+                <dt>Action</dt>
+                <dd>Checked the catalog against stock and supplier data, corrected errors, and removed duplicates.</dd>
+              </div>
+              <div class="wo-row wo-result">
+                <dt>Result</dt>
+                <dd>The catalog became more accurate and easier for the team to maintain.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="work-order">
+            <div class="wo-header">
+              <span class="wo-id">WORK ORDER #WO-102</span>
+              <span class="wo-status">COMPLETED</span>
+            </div>
+            <h3>Product Listing Quality</h3>
+            <dl class="wo-dl">
+              <div class="wo-row">
+                <dt>Problem</dt>
+                <dd>Some listings had wrong titles, images, prices, or specifications, causing customer confusion.</dd>
+              </div>
+              <div class="wo-row">
+                <dt>Action</dt>
+                <dd>Reviewed listings with a checklist, fixed the errors, and verified the changes after they went live.</dd>
+              </div>
+              <div class="wo-row wo-result">
+                <dt>Result</dt>
+                <dd>Listings became clearer and more consistent.</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Returns Desk -->
+    <section id="returns-desk" class="section" aria-labelledby="returns-title">
+      <div class="container">
+        <div class="returns-desk-card" id="returnsDeskCard">
+          <div class="returns-header">
+            <div>
+              <span class="section-tag">Returns Desk</span>
+              <h2 id="returns-title" class="section-title">Reverse Logistics: Returns Tracking &amp; Follow-Up</h2>
+            </div>
+            <div class="resolved-stamp" aria-label="Status: Resolved">RESOLVED</div>
+          </div>
+
+          <div class="returns-track" aria-hidden="true">
+            <div class="returns-lane">
+              <span class="lane-label">Customer</span>
+              <span class="lane-line"></span>
+              <span class="lane-label">Returns Desk</span>
+            </div>
+            <img src="assets/return-parcel.svg" alt="" class="return-parcel-img" />
+          </div>
+
+          <dl class="wo-dl returns-dl">
+            <div class="wo-row">
+              <dt>Problem</dt>
+              <dd>Frequent returns, with reasons not tracked clearly, which delayed follow-up.</dd>
+            </div>
+            <div class="wo-row">
+              <dt>Action</dt>
+              <dd>Recorded each return by product and reason, checked repeat issues, and coordinated with the warehouse and courier teams.</dd>
+            </div>
+            <div class="wo-row wo-result">
+              <dt>Result</dt>
+              <dd>Return reasons became easier to spot, and pending cases were followed up faster.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Experience as Shipment Tracking History -->
+    <section id="experience" class="section section-alt" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Stop 04 &bull; Tracking History</span>
+          <h2 id="experience-title" class="section-title">Shipment Tracking History</h2>
+          <p class="section-subtitle">Career milestones ordered newest first, plus resume-verified tools &amp; education.</p>
+        </div>
+
+        <ol class="tracking-history">
+          <li class="tracking-event is-current">
+            <div class="event-marker" aria-hidden="true"></div>
+            <div class="event-card">
+              <div class="event-top">
+                <div>
+                  <span class="event-badge">IN TRANSIT &bull; CURRENT ROLE</span>
+                  <h3>Operations Executive</h3>
+                  <p class="event-org">ICP Solutions Private Ltd</p>
+                </div>
+                <span class="event-date">Oct 2025 &ndash; Present</span>
+              </div>
+              <ul class="event-list">
+                <li>Managed and processed daily Shopify orders, ensuring accurate fulfillment and timely dispatch.</li>
+                <li>Used Shopify and internal tools for inventory tracking, operational workflow, and customer issue handling.</li>
+                <li>Coordinated with product vendors for inventory replenishment and issue resolution.</li>
+                <li>Handled product listings, returns tracking, and operational reporting.</li>
+                <li>Improved operational efficiency through strong coordination and process monitoring.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tracking-event">
+            <div class="event-marker" aria-hidden="true"></div>
+            <div class="event-card">
+              <div class="event-top">
+                <div>
+                  <span class="event-badge badge-delivered">DELIVERED</span>
+                  <h3>Lab Assistant &ndash; Technical Support &amp; Maintenance</h3>
+                  <p class="event-org">Malla Reddy Engineering College</p>
+                </div>
+                <span class="event-date">Mar 2024 &ndash; May 2025</span>
+              </div>
+              <ul class="event-list">
+                <li>Provided technical support during programming lab sessions by configuring systems, IDEs, and compilers.</li>
+                <li>Troubleshot Python, Java, and C/C++ coding environment issues for students.</li>
+                <li>Supported faculty with lab setup, software installation, and maintenance.</li>
+                <li>Performed system backups, access control, and lab security monitoring.</li>
+                <li>Assisted in updating technical lab materials aligned with academic requirements.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="manifest-grid">
+          <div class="manifest-card">
+            <h3>Tools &amp; Tech (From Resume)</h3>
             <div class="tag-row">
+              <span class="tag tag-orange">Shopify</span>
               <span class="tag">SQL</span>
               <span class="tag">MySQL</span>
               <span class="tag">Python</span>
               <span class="tag">Pandas</span>
               <span class="tag">NumPy</span>
               <span class="tag">R</span>
-            </div>
-          </div>
-
-          <div class="tool-box">
-            <h3>Developer &amp; Web Tools</h3>
-            <div class="tag-row">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
-              <span class="tag">Git</span>
-              <span class="tag">GitHub</span>
+              <span class="tag">HTML / CSS / JS</span>
+              <span class="tag">Git &amp; GitHub</span>
               <span class="tag">VS Code</span>
               <span class="tag">Jupyter Notebook</span>
               <span class="tag">Postman</span>
-              <span class="tag">Flask</span>
             </div>
+          </div>
+
+          <div class="manifest-card">
+            <h3>Education</h3>
+            <p class="edu-line"><strong>MCA (Pursuing)</strong> &bull; Wesley Post Graduate College (2025 &ndash; 2027)</p>
+            <p class="edu-line"><strong>B.Sc (MSCS)</strong> &bull; Siva Sivani Degree College (2020 &ndash; 2023) &bull; 79%</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
+    <!-- 7. Contact: Ready to Dispatch -->
     <section id="contact" class="section" aria-labelledby="contact-title">
       <div class="container">
-        <div class="contact-panel">
-          <span class="section-tag">Contact</span>
-          <h2 id="contact-title" class="section-title">Available for opportunities</h2>
-          <p class="contact-lead">
-            Looking for E-commerce Operations Executive roles where I can contribute to catalog accuracy, listing quality, order fulfillment, and returns operations.
+        <div class="dispatch-card">
+          <span class="section-tag">Stop 05 &bull; Final Destination</span>
+          <h2 id="contact-title" class="section-title">Ready to dispatch</h2>
+          <p class="dispatch-lead">
+            Open to E-commerce Operations Executive opportunities. Reach out via email or connect with me on LinkedIn.
           </p>
-          <div class="contact-buttons">
-            <a href="mailto:pampanaprkp@gmail.com" class="btn btn-primary">Email</a>
+          <div class="dispatch-actions">
+            <a href="mailto:pampanaprkp@gmail.com" class="btn btn-primary">Email: pampanaprkp@gmail.com</a>
             <a
               href="https://www.linkedin.com/in/ramakrishna-prasad-21a28a267"
               class="btn btn-secondary"
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn
+              LinkedIn Profile
             </a>
           </div>
-          <p class="contact-email-note">pampanaprkp@gmail.com</p>
         </div>
       </div>
     </section>
@@ -411,18 +494,58 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="currentYear"></span> Pampana Ramakrishna Prasad</p>
-      <a href="#top">Back to top &uarr;</a>
+      <p>&copy; <span id="currentYear"></span> Pampana Ramakrishna Prasad &bull; Parcel Journey Portfolio</p>
+      <a href="#top">Back to dispatch &uarr;</a>
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
-    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
-    <div class="lightbox-dialog">
-      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close enlarged image">&times;</button>
-      <img src="" alt="" id="lightboxImg" />
-      <p class="lightbox-caption" id="lightboxCaption"></p>
+  <!-- Recruiter Express View Modal -->
+  <div class="express-modal" id="expressModal" role="dialog" aria-modal="true" aria-labelledby="expressTitle" hidden>
+    <div class="express-backdrop" id="expressBackdrop"></div>
+    <div class="express-dialog">
+      <div class="express-head">
+        <div>
+          <span class="label-badge">EXPRESS SUMMARY</span>
+          <h2 id="expressTitle">Pampana Ramakrishna Prasad</h2>
+          <p class="express-role">E-commerce Operations Executive</p>
+        </div>
+        <button type="button" class="express-close" id="expressClose" aria-label="Close Recruiter Express View">&times;</button>
+      </div>
+
+      <div class="express-grid">
+        <div class="express-block">
+          <h3>Top Skills</h3>
+          <ul>
+            <li>Shopify Order Processing &amp; Fulfillment</li>
+            <li>Catalog Management &amp; Product Listing QA</li>
+            <li>Returns Tracking &amp; Warehouse/Courier Follow-Up</li>
+            <li>Inventory Tracking &amp; Vendor Coordination</li>
+            <li>Operational Reporting (SQL, MySQL, Python, Pandas)</li>
+          </ul>
+        </div>
+
+        <div class="express-block">
+          <h3>Experience</h3>
+          <p><strong>Operations Executive</strong> &mdash; ICP Solutions Private Ltd (Oct 2025 &ndash; Present)</p>
+          <p><strong>Lab Assistant (Tech Support)</strong> &mdash; Malla Reddy Engineering College (Mar 2024 &ndash; May 2025)</p>
+          <p><strong>Education:</strong> MCA (Pursuing, 2025&ndash;2027) &bull; B.Sc MSCS (79%)</p>
+        </div>
+      </div>
+
+      <div class="express-footer">
+        <a href="mailto:pampanaprkp@gmail.com" class="btn btn-primary">Email: pampanaprkp@gmail.com</a>
+        <a
+          href="https://www.linkedin.com/in/ramakrishna-prasad-21a28a267"
+          class="btn btn-secondary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+        <a href="Pampana_Ramakrishna_Prasad_Public_Resume.pdf" class="btn btn-kraft" download>
+          Download Public Resume
+        </a>
+      </div>
     </div>
   </div>
 
