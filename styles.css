@@ -339,13 +339,110 @@ a:hover {
 /* Hero Shipping Label */
 .hero {
   padding: 3.5rem 0 4.5rem;
+  overflow: hidden;
 }
 
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 2rem;
-  align-items: center;
+  align-items: end;
+}
+
+.hero-truck-stage {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding-top: 0.5rem;
+}
+
+.truck-wrapper {
+  width: 100%;
+  max-width: 420px;
+  margin-left: auto;
+}
+
+.hero-truck-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.truck-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.hero-road {
+  width: 100%;
+  height: 4px;
+  background: var(--navy);
+  border-radius: 999px;
+  margin-top: -6px;
+}
+
+.truck-caption {
+  margin: 0.55rem 0 0;
+  font-size: 0.82rem;
+  color: var(--navy-muted);
+  font-style: italic;
+  text-align: right;
+}
+
+/* Opening Hero Animation (~3s total) */
+@keyframes truckDrive {
+  from {
+    transform: translateX(-115vw);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes wheelSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(720deg);
+  }
+}
+
+@keyframes bioSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero.hero-animate .truck-wrapper {
+    animation: truckDrive 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .hero.hero-animate .truck-wheel {
+    animation: wheelSpin 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .hero.hero-animate .recipient-name {
+    animation: bioSlideIn 0.38s ease-out 1.6s both;
+  }
+
+  .hero.hero-animate .recipient-role {
+    animation: bioSlideIn 0.38s ease-out 1.9s both;
+  }
+
+  .hero.hero-animate .recipient-summary {
+    animation: bioSlideIn 0.38s ease-out 2.2s both;
+  }
+
+  .hero.hero-animate .label-footer {
+    animation: bioSlideIn 0.38s ease-out 2.5s both;
+  }
 }
 
 .shipping-label {
@@ -1118,6 +1215,17 @@ a:hover {
   .return-parcel-img,
   .resolved-stamp {
     transition: none;
+  }
+
+  .hero.hero-animate .truck-wrapper,
+  .hero.hero-animate .truck-wheel,
+  .hero.hero-animate .recipient-name,
+  .hero.hero-animate .recipient-role,
+  .hero.hero-animate .recipient-summary,
+  .hero.hero-animate .label-footer {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 
   .returns-desk-card.is-resolved .return-parcel-img {

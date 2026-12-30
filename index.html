@@ -107,10 +107,45 @@
           </div>
         </div>
 
-        <figure class="illustration-box">
-          <img src="assets/van.svg" alt="Original illustration of a delivery van in motion" />
-          <figcaption>Illustration &mdash; parcel dispatch &amp; delivery van.</figcaption>
-        </figure>
+        <div class="hero-truck-stage">
+          <div class="truck-wrapper" aria-hidden="true">
+            <svg class="hero-truck-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img" aria-label="Original illustration of a delivery truck">
+              <!-- Motion lines -->
+              <line x1="24" y1="92" x2="88" y2="92" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+              <line x1="10" y1="118" x2="74" y2="118" stroke="#D4A373" stroke-width="4" stroke-linecap="round"/>
+              <line x1="40" y1="144" x2="92" y2="144" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+              <!-- Cargo Box -->
+              <rect x="112" y="58" width="248" height="142" rx="12" fill="#0F172A"/>
+              <rect x="136" y="84" width="84" height="72" rx="6" fill="#D4A373"/>
+              <rect x="168" y="84" width="20" height="22" fill="#EA580C"/>
+              <line x1="148" y1="136" x2="206" y2="136" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+              <line x1="238" y1="100" x2="332" y2="100" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+              <line x1="238" y1="122" x2="312" y2="122" stroke="#D4A373" stroke-width="4" stroke-linecap="round"/>
+              <line x1="238" y1="144" x2="288" y2="144" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+              <!-- Cab -->
+              <path d="M360 94h64c12 0 22 7 28 18l24 44c3 6 4 12 4 18v26H360V94z" fill="#EA580C"/>
+              <path d="M376 110h42c7 0 13 4 16 10l14 26h-72V110z" fill="#FFFFFF"/>
+              <!-- Bumper -->
+              <rect x="104" y="188" width="382" height="16" rx="6" fill="#1E293B"/>
+              <!-- Rotating Rear Wheel -->
+              <g class="truck-wheel">
+                <circle cx="184" cy="212" r="28" fill="#0F172A" stroke="#FAF8F5" stroke-width="4"/>
+                <circle cx="184" cy="212" r="11" fill="#D4A373"/>
+                <line x1="184" y1="190" x2="184" y2="234" stroke="#FAF8F5" stroke-width="2.5"/>
+                <line x1="162" y1="212" x2="206" y2="212" stroke="#FAF8F5" stroke-width="2.5"/>
+              </g>
+              <!-- Rotating Front Wheel -->
+              <g class="truck-wheel">
+                <circle cx="416" cy="212" r="28" fill="#0F172A" stroke="#FAF8F5" stroke-width="4"/>
+                <circle cx="416" cy="212" r="11" fill="#D4A373"/>
+                <line x1="416" y1="190" x2="416" y2="234" stroke="#FAF8F5" stroke-width="2.5"/>
+                <line x1="394" y1="212" x2="438" y2="212" stroke="#FAF8F5" stroke-width="2.5"/>
+              </g>
+            </svg>
+          </div>
+          <div class="hero-road" aria-hidden="true"></div>
+          <p class="truck-caption">Illustration &mdash; parcel dispatch &amp; delivery truck.</p>
+        </div>
       </div>
     </section>
 

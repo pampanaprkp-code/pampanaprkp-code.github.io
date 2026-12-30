@@ -1,4 +1,18 @@
 document.addEventListener("DOMContentLoaded", () => {
+  const heroSection = document.querySelector(".hero");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (heroSection && !prefersReducedMotion) {
+    try {
+      if (!sessionStorage.getItem("heroAnimated")) {
+        sessionStorage.setItem("heroAnimated", "1");
+        heroSection.classList.add("hero-animate");
+      }
+    } catch {
+      heroSection.classList.add("hero-animate");
+    }
+  }
+
   const navToggle = document.getElementById("navToggle");
   const primaryNav = document.getElementById("primaryNav");
   const navLinks = primaryNav ? primaryNav.querySelectorAll("a") : [];
