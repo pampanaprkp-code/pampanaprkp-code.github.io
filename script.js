@@ -34,6 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const progress = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
     if (routeFill) {
       routeFill.style.width = `${progress}%`;
+      routeFill.style.setProperty("--route-progress", `${progress}%`);
     }
 
     let activeIndex = 0;
