@@ -421,27 +421,27 @@ a:hover {
 
 @media (prefers-reduced-motion: no-preference) {
   .hero.hero-animate .truck-wrapper {
-    animation: truckDrive 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: truckDrive 2.4s cubic-bezier(0.25, 0.85, 0.35, 1) both;
   }
 
   .hero.hero-animate .truck-wheel {
-    animation: wheelSpin 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation: wheelSpin 2.4s cubic-bezier(0.25, 0.85, 0.35, 1) both;
   }
 
   .hero.hero-animate .recipient-name {
-    animation: bioSlideIn 0.38s ease-out 1.6s both;
+    animation: bioSlideIn 0.35s ease-out 2.3s both;
   }
 
   .hero.hero-animate .recipient-role {
-    animation: bioSlideIn 0.38s ease-out 1.9s both;
+    animation: bioSlideIn 0.35s ease-out 2.55s both;
   }
 
   .hero.hero-animate .recipient-summary {
-    animation: bioSlideIn 0.38s ease-out 2.2s both;
+    animation: bioSlideIn 0.35s ease-out 2.8s both;
   }
 
   .hero.hero-animate .label-footer {
-    animation: bioSlideIn 0.38s ease-out 2.5s both;
+    animation: bioSlideIn 0.35s ease-out 3.05s both;
   }
 }
 
